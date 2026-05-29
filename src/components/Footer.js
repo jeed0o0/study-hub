@@ -11,7 +11,7 @@ function Footer() {
           <Col md={4}>
             <h5>About Us</h5>
             <p>
-              © 2025 Course Platform. Empowering learners worldwide with
+              © 2026 Course Platform. Empowering learners worldwide with
               top-notch courses and resources. Your journey starts here.
             </p>
           </Col>
@@ -84,7 +84,7 @@ function Footer() {
 
         <Row>
           <Col className="text-center">
-            <p className="mb-0">© 2025 course platform. All rights reserved.</p>
+            <p className="mb-0">© 2026 course platform. All rights reserved.</p>
           </Col>
         </Row>
       </Container>
